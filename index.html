@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>小俣通商｜羽毛布団のリフォーム・洋服のお直し｜山梨県都留市</title>
-<meta name="description" content="山梨県都留市の小俣通商。ネットショップ「おかふか（okafuka）」も運営しています。羽毛布団のリフォームは22,000円〜（側生地：サテン60）、足し羽毛200gまで込み・納期約10日。洋服のお直しも承ります。店で職人が仕立てています。お見積りは無料、お電話でご相談ください。">
+<meta name="description" content="山梨県都留市の小俣通商。ネットショップ「おかふか（okafuka）」も運営しています。羽毛布団のリフォームは19,000円〜（サテン生地は22,000円〜）、足し羽毛200gまで込み・納期約10日。洋服のお直しも承ります。店で職人が仕立てています。お見積りは無料、お電話でご相談ください。">
 <meta name="google-site-verification" content="EE7JEkmgWmrdkuoDHzn6ejxv2B1gsbwvkLF9-y5cmiE" />
 <script type="application/ld+json">
 {
@@ -165,6 +165,43 @@
   .shoplink strong{display:block;font-size:17px;color:var(--accent)}
   .shoplink span{font-size:14px;color:var(--ink-soft)}
 
+  .shoplink .slogo{display:block;height:36px;width:auto;margin:2px 0 10px}
+  .shoplink .slogo.round{height:72px;width:72px;margin:0 0 8px}
+  .zlink{padding:0 0 14px;overflow:hidden}
+  .zlink img{display:block;width:100%;height:auto;margin:0 0 12px}
+  .zlink strong,.zlink span{display:block;padding:0 18px}
+
+  /* ---- メニュー ---- */
+  html{scroll-behavior:smooth}
+  [id]{scroll-margin-top:12px}
+  .menu{margin:22px 0 0;text-align:left}
+  .menu-title{font-size:15px;font-weight:700;color:var(--ink-soft);letter-spacing:.2em;text-align:center;margin:0 0 10px}
+  .menu-cards{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+  .menu-card{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px 10px 10px;text-decoration:none;color:var(--ink);box-shadow:0 1px 0 rgba(0,0,0,.04)}
+  .menu-card img{width:96px;height:80px;object-fit:cover;border-radius:8px;flex:none}
+  .menu-card .mtxt{flex:1;min-width:0;line-height:1.55}
+  .menu-card strong{display:block;font-size:17px;color:var(--accent)}
+  .menu-card .mprice{display:block;font-size:16px;font-weight:700}
+  .menu-card .msub{display:block;font-size:12.5px;color:var(--ink-soft)}
+  .menu-card .nw{white-space:nowrap}
+  .menu-card img.contain{object-fit:contain;background:#fff}
+  @media (max-width:370px){
+    .menu-card img{width:72px;height:64px}
+    .menu-card .nw{white-space:normal}
+  }
+  .menu-card::after{content:"›";font-size:26px;line-height:1;color:var(--accent);flex:none}
+  .menu-links{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+  .menu-links a{display:block;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 8px;font-size:15px;font-weight:700;color:var(--accent);text-decoration:none}
+  .menu .tax{font-size:12.5px;color:var(--ink-soft);text-align:center;margin:10px 0 0}
+  @media (min-width:640px){
+    .menu-cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .menu-card{flex-direction:column;align-items:stretch;gap:8px;padding:0 0 12px;overflow:hidden}
+    .menu-card img{width:100%;height:auto;aspect-ratio:4/3;border-radius:0}
+    .menu-card .mtxt{padding:0 12px}
+    .menu-card::after{display:none}
+  }
+  .contact{text-align:center}
+
   footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--ink-soft)}
 
   /* 羽毛の料金表：1列目を広げて折り返しを減らす（以降の指定に負けないよう末尾に置く） */
@@ -191,13 +228,44 @@
     </a>
     <p class="quickinfo">
       <span>月〜金 9:00〜18:00</span>／<span>土 9:00〜12:00</span><br>
-      <span>日曜・祝日定休</span><br>
-      <span>羽毛布団のリフォーム <b>22,000円〜</b></span><span>（側生地：サテン60）</span><br>
-      <span>洋服のお直し <b>300円〜</b></span><br>
-      <span>羽毛布団は<b>お取りに伺います</b></span><span>（都留市は無料）</span>
-      <span class="tax">価格はすべて税込です</span>
+      <span>日曜・祝日定休</span>
     </p>
-    <a class="mailbtn" href="mailto:info@omata-tsusho.com" style="margin-top:12px">✉ メールでお問い合わせ</a>
+
+    <nav class="menu" aria-label="メニュー">
+      <p class="menu-title">メニュー</p>
+      <div class="menu-cards">
+        <a class="menu-card" href="#futon">
+          <img src="photo-feather.jpg" alt="羽毛布団のリフォームの作業風景">
+          <span class="mtxt">
+            <strong>羽毛布団のリフォーム</strong>
+            <span class="mprice">19,000円〜</span>
+            <span class="msub"><span class="nw">側生地：</span><wbr><span class="nw">サテン60・80・100、</span><wbr><span class="nw">テトロン</span><br><span class="nw">お取りに伺います</span><wbr><span class="nw">（都留市は無料）</span></span>
+          </span>
+        </a>
+        <a class="menu-card" href="#naoshi">
+          <img src="photo-work.jpg" alt="お直しの作業風景">
+          <span class="mtxt">
+            <strong>洋服のお直し</strong>
+            <span class="mprice">300円〜</span>
+            <span class="msub"><span class="nw">丈つめ・</span><wbr><span class="nw">ウエストの出し入れ・</span><wbr><span class="nw">ファスナーの交換など</span></span>
+          </span>
+        </a>
+        <a class="menu-card" href="zabuton/">
+          <img class="contain" src="zabuton/img/gara-karakusa-botan-kokyu.jpg" alt="唐草牡丹の座布団カバー">
+          <span class="mtxt">
+            <strong>仏前座布団カバー</strong>
+            <span class="msub"><span class="nw">柄・サイズ・</span><wbr><span class="nw">縫製のこだわり</span><br><span class="nw">（専用のページへ）</span></span>
+          </span>
+        </a>
+      </div>
+      <div class="menu-links">
+        <a href="#shop">店舗のご案内</a>
+        <a href="#contact">お問い合わせ</a>
+      </div>
+      <p class="tax">価格はすべて税込です</p>
+    </nav>
+
+    <a class="mailbtn" href="mailto:info@omata-tsusho.com" style="margin-top:22px">✉ メールでお問い合わせ</a>
     <p class="note" style="margin:12px 0 0">分からないことは、お電話でお気軽にどうぞ。営業時間外は、メールでもお問い合わせいただけます。</p>
   </div>
 </header>
@@ -209,7 +277,7 @@
   <div class="wrap">
     <h2>サービス内容と料金</h2>
 
-    <div class="card">
+    <div class="card" id="futon">
       <h3>羽毛布団のリフォーム</h3>
       <p>お使いの羽毛を取り出し、ふるいにかけて細かい羽根やホコリを取り除いて、新しい側生地にお仕立て直します。工場に出すのではなく、店で職人が仕立てています。</p>
       <p>料金は下の表のとおりですので、<strong>お電話でもおおよそのお見積りをお伝えできます</strong>。お布団の大きさと、ご希望の側生地をお聞かせください。</p>
@@ -219,7 +287,7 @@
       <ul>
         <li>足し羽毛は200gまで料金に含みます</li>
         <li>納期は約10日。お支払いは仕上がりのときで結構です</li>
-        <li>側生地は綿100%（60番・80番）とテトロンからお選びいただけます</li>
+        <li>側生地は綿100%<span style="white-space:nowrap">（60番・80番・100番）</span>とテトロンからお選びいただけます</li>
       </ul>
 
       <h4>お渡しまでの流れ</h4>
@@ -229,7 +297,8 @@
       <h4>料金</h4>
       <table class="price-futon">
         <tr><th>側生地</th><th>シングル</th><th>ダブル</th></tr>
-        <tr><th>綿100%・80番<span class="grade">上質</span></th><td class="price">25,000円</td><td class="price">37,000円</td></tr>
+        <tr><th>綿100%・100番（サテン）<span class="grade">最上質</span></th><td class="price">27,000円</td><td class="price">40,000円</td></tr>
+        <tr><th>綿100%・80番（サテン）<span class="grade">上質</span></th><td class="price">25,000円</td><td class="price">37,000円</td></tr>
         <tr><th>綿100%・60番（サテン）<span class="grade">おすすめ</span></th><td class="price">22,000円</td><td class="price">33,000円</td></tr>
         <tr><th>テトロン<span class="grade">お手軽</span></th><td class="price">19,000円</td><td class="price">28,000円</td></tr>
         <tr><th>足し羽毛<span class="grade">200gを超えた分</span></th><td class="price" colspan="2">100gあたり 3,000円</td></tr>
@@ -253,7 +322,7 @@
       <p class="note">お取りに伺い、仕上がりをお届けするまでの往復の料金です。枚数は問いませんので、何枚でもまとめてお出しいただけます。</p>
     </div>
 
-    <div class="card">
+    <div class="card" id="naoshi">
       <h3>洋服のお直し</h3>
       <p>サイズが合わなくなった服、傷んでしまった服を、着られる状態に戻します。お直しは、ご持ち込みでお受けしています。</p>
       <img class="photo" src="photo-work.jpg" alt="お直しの作業風景">
@@ -326,23 +395,26 @@
     <h2>ネットショップ「おかふか」</h2>
     <div class="shoplinks">
       <a class="shoplink" href="https://okfka.buyshop.jp" target="_blank" rel="noopener">
+        <img class="slogo round" src="okafuka-logo.jpg" width="72" height="72" alt="おかふか（小俣通商のネットショップ）のロゴ">
         <strong>ネットショップ「おかふか」はこちら</strong>
         <span>BASE（okfka.buyshop.jp）</span>
       </a>
       <a class="shoplink" href="https://www.amazon.co.jp/s?k=okafuka" target="_blank" rel="noopener">
+        <img class="slogo" src="amazon-available-jp.png" width="196" height="36" alt="こちらで提供中 amazon">
         <strong>Amazonの「おかふか」はこちら</strong>
         <span>Amazon.co.jp</span>
       </a>
     </div>
-    <p class="note" style="margin:14px 0 0">座布団カバーは、Amazonでは決まったサイズのみのお取り扱いです。お店では、お好みのサイズ・枚数のご相談も承ります。</p>
-    <a class="shoplink" href="zabuton/" style="margin-top:14px">
+    <p class="note" style="margin:14px 0 0">仏前座布団カバーは、Amazonでは決まったサイズのみのお取り扱いです。お店では、お好みのサイズ・枚数のご相談も承ります。</p>
+    <a class="shoplink zlink" href="zabuton/" style="margin-top:14px">
+      <img src="zabuton/img/hero-butsudan.jpg" width="1024" height="544" alt="仏前座布団カバー　上品な金襴の美しさで、大切な空間をより一層格調高く">
       <strong>仏前座布団カバーのページへ</strong>
       <span>柄・サイズ・縫製のこだわり（このサイト内のページです）</span>
     </a>
   </div>
 </section>
 
-<section>
+<section id="shop">
   <div class="wrap">
     <h2>店舗のご案内</h2>
     <img class="photo" src="photo-exterior.jpg" alt="小俣通商の外観">
@@ -361,6 +433,22 @@
 
     <a class="mapbtn" style="margin-top:18px" target="_blank" rel="noopener"
        href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B0%8F%E4%BF%A3%E9%80%9A%E5%95%86%20%E5%B1%B1%E6%A2%A8%E7%9C%8C%E9%83%BD%E7%95%99%E5%B8%82%E3%81%A4%E3%82%8B3-11-11">📍 Googleマップで道順を見る</a>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2 style="text-align:left">お問い合わせ</h2>
+    <a class="callbtn" href="tel:0554451356">
+      0554-45-1356
+      <small>お見積りは無料です。お気軽にお電話ください</small>
+    </a>
+    <p class="quickinfo">
+      <span>月〜金 9:00〜18:00</span>／<span>土 9:00〜12:00</span><br>
+      <span>日曜・祝日定休</span>
+    </p>
+    <a class="mailbtn" href="mailto:info@omata-tsusho.com" style="margin-top:12px">✉ メールでお問い合わせ</a>
+    <p class="note" style="margin:12px 0 0">分からないことは、お電話でお気軽にどうぞ。営業時間外は、メールでもお問い合わせいただけます。</p>
   </div>
 </section>
 

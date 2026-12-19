@@ -6,6 +6,9 @@
 <title>仏前座布団カバー（金襴）｜小俣通商・おかふか｜山梨県都留市</title>
 <meta name="description" content="山梨県都留市の小俣通商が一枚ずつ縫う、仏前座布団カバー。唐草牡丹・菊・金なし紫などの柄と、角房の付き・無しをご案内します。ネットショップ「おかふか」でも販売しています。サイズ・枚数のご相談は店頭で承ります。">
 <link rel="canonical" href="https://omata-tsusho.com/zabuton/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&display=swap">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -33,7 +36,7 @@
     margin:0;
     background:var(--paper);
     color:var(--ink);
-    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic Medium","Yu Gothic",Meiryo,system-ui,sans-serif;
+    font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho","YuMincho",serif;
     line-height:1.8;
     font-size:17px;
   }
@@ -44,7 +47,7 @@
 
   /* ---- 上：店名とトップへのリンク ---- */
   .subhead{
-    background:linear-gradient(180deg,#f3ece0 0%,var(--paper) 100%);
+    background:transparent;
     border-bottom:1px solid var(--line);
     padding:14px 0;
     font-size:14px;color:var(--ink-soft);
@@ -126,6 +129,13 @@
   .backbtn{display:inline-block;margin-top:4px;color:var(--accent);font-weight:700;text-decoration:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 18px;font-size:15px}
 
   footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--ink-soft)}
+
+  /* ページ全体の背景（和紙・雲・菊） */
+  body{background:#f7f3e9}
+  body::before{content:"";position:fixed;inset:0;z-index:-1;background:#f7f3e9 url(img/bg-washi.jpg) center top/cover no-repeat}
+  @media (max-aspect-ratio:1/1){
+    body::before{background-size:100% auto;background-position:center bottom}
+  }
 </style>
 </head>
 <body>
@@ -136,7 +146,7 @@
 
 <!-- ① 大きな写真と一文 -->
 <div class="hero">
-  <img src="img/hero-butsudan.jpg" width="1600" height="1026" alt="仏壇の前の畳に置いた座布団カバー">
+  <img src="img/hero-butsudan.jpg" width="1024" height="544" alt="仏壇の前に置いた金襴の座布団カバー。画像の文字：仏前座布団カバー　上品な金襴の美しさで、大切な空間をより一層格調高く">
   <div class="wrap">
     <h1><span>仏壇の前に、<wbr>上品な金襴の座布団カバーを。</span><span>山梨県都留市の小俣通商が、<wbr>一枚ずつ縫っています。</span></h1>
     <p class="sub">サイズ・枚数のご相談は、店頭で承ります。</p>
@@ -149,9 +159,9 @@
     <div class="grid">
 
       <article class="pcard">
-        <div class="pimg"><img src="img/gara-karakusa-botan-kokyu.jpg" width="679" height="710" loading="lazy" alt="唐草牡丹（高級）の座布団カバー。金糸で唐草と牡丹を細かく織りなした金襴の柄"></div>
+        <div class="pimg"><img src="img/gara-karakusa-botan-kokyu.jpg" width="679" height="710" loading="lazy" alt="唐草牡丹の座布団カバー。金糸で唐草と牡丹を細かく織りなした金襴の柄"></div>
         <div class="pbody">
-          <h3>唐草牡丹（高級）</h3>
+          <h3>唐草牡丹</h3>
           <p>金糸で唐草と牡丹を織りなした、細やかな柄の金襴です。</p>
           <table class="spec">
             <tr><th>サイズ</th><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td></tr>
