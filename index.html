@@ -165,11 +165,16 @@
   .shoplink strong{display:block;font-size:17px;color:var(--accent)}
   .shoplink span{font-size:14px;color:var(--ink-soft)}
 
-  .shoplink .slogo{display:block;height:36px;width:auto;margin:2px 0 10px}
-  .shoplink .slogo.round{height:72px;width:72px;margin:0 0 8px}
+  .shoplink.side{display:flex;align-items:center;gap:14px}
+  .shoplink .stxt{display:block;flex:1;min-width:0}
+  .shoplink .stxt>span{display:block;margin-top:2px}
+  .shoplink .nw{white-space:nowrap;color:inherit;font-size:inherit}
+  .shoplink .slogo{display:block;flex:none;width:clamp(140px,38vw,196px);height:auto}
+  .shoplink .slogo.round{width:72px;height:72px}
   .zlink{padding:0 0 14px;overflow:hidden}
   .zlink img{display:block;width:100%;height:auto;margin:0 0 12px}
   .zlink strong,.zlink span{display:block;padding:0 18px}
+  .zlink .znote{margin-top:8px;font-size:13px;line-height:1.7}
 
   /* ---- メニュー ---- */
   html{scroll-behavior:smooth}
@@ -231,8 +236,8 @@
       <span>日曜・祝日定休</span>
     </p>
 
-    <nav class="menu" aria-label="メニュー">
-      <p class="menu-title">メニュー</p>
+    <nav class="menu" aria-label="サービス一覧">
+      <p class="menu-title">サービス一覧</p>
       <div class="menu-cards">
         <a class="menu-card" href="#futon">
           <img src="photo-feather.jpg" alt="羽毛布団のリフォームの作業風景">
@@ -251,7 +256,7 @@
           </span>
         </a>
         <a class="menu-card" href="zabuton/">
-          <img class="contain" src="zabuton/img/gara-karakusa-botan-kokyu.jpg" alt="唐草牡丹の座布団カバー">
+          <img class="contain" src="zabuton/img/menu-kiku.jpg" alt="菊の座布団カバー">
           <span class="mtxt">
             <strong>仏前座布団カバー</strong>
             <span class="msub"><span class="nw">柄・サイズ・</span><wbr><span class="nw">縫製のこだわり</span><br><span class="nw">（専用のページへ）</span></span>
@@ -264,9 +269,6 @@
       </div>
       <p class="tax">価格はすべて税込です</p>
     </nav>
-
-    <a class="mailbtn" href="mailto:info@omata-tsusho.com" style="margin-top:22px">✉ メールでお問い合わせ</a>
-    <p class="note" style="margin:12px 0 0">分からないことは、お電話でお気軽にどうぞ。営業時間外は、メールでもお問い合わせいただけます。</p>
   </div>
 </header>
 <div class="wrap" style="padding-top:24px">
@@ -394,22 +396,26 @@
   <div class="wrap">
     <h2>ネットショップ「おかふか」</h2>
     <div class="shoplinks">
-      <a class="shoplink" href="https://okfka.buyshop.jp" target="_blank" rel="noopener">
+      <a class="shoplink side" href="https://okfka.buyshop.jp" target="_blank" rel="noopener">
+        <span class="stxt">
+          <strong><span class="nw">ネットショップ</span><wbr><span class="nw">「おかふか」</span><wbr><span class="nw">はこちら</span></strong>
+          <span>BASE（okfka.buyshop.jp）</span>
+        </span>
         <img class="slogo round" src="okafuka-logo.jpg" width="72" height="72" alt="おかふか（小俣通商のネットショップ）のロゴ">
-        <strong>ネットショップ「おかふか」はこちら</strong>
-        <span>BASE（okfka.buyshop.jp）</span>
       </a>
-      <a class="shoplink" href="https://www.amazon.co.jp/s?k=okafuka" target="_blank" rel="noopener">
+      <a class="shoplink side" href="https://www.amazon.co.jp/s?k=okafuka" target="_blank" rel="noopener">
+        <span class="stxt">
+          <strong><span class="nw">Amazonの</span><wbr><span class="nw">「おかふか」</span><wbr><span class="nw">はこちら</span></strong>
+          <span>Amazon.co.jp</span>
+        </span>
         <img class="slogo" src="amazon-available-jp.png" width="196" height="36" alt="こちらで提供中 amazon">
-        <strong>Amazonの「おかふか」はこちら</strong>
-        <span>Amazon.co.jp</span>
       </a>
     </div>
-    <p class="note" style="margin:14px 0 0">仏前座布団カバーは、Amazonでは決まったサイズのみのお取り扱いです。お店では、お好みのサイズ・枚数のご相談も承ります。</p>
     <a class="shoplink zlink" href="zabuton/" style="margin-top:14px">
       <img src="zabuton/img/hero-butsudan.jpg" width="1024" height="544" alt="仏前座布団カバー　上品な金襴の美しさで、大切な空間をより一層格調高く">
       <strong>仏前座布団カバーのページへ</strong>
       <span>柄・サイズ・縫製のこだわり（このサイト内のページです）</span>
+      <span class="znote">仏前座布団カバーは、Amazonでは決まったサイズのみのお取り扱いです。お店では、お好みのサイズ・枚数のご相談も承ります。</span>
     </a>
   </div>
 </section>
