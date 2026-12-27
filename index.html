@@ -147,6 +147,22 @@
   td.price{text-align:right;white-space:nowrap}
   .note{font-size:14px;color:var(--ink-soft)}
   .photo{display:block;width:100%;height:auto;border-radius:12px;margin:0 0 14px}
+  .hook{text-align:center;margin:4px 0 18px}
+  .catch{font-size:22px;font-weight:700;color:var(--accent);line-height:1.55;margin:0 0 6px}
+  .catch-sub{font-size:16px;font-weight:700;color:var(--warm);margin:0}
+  .hook .nw,.merit .nw{white-space:nowrap}
+  .reasons-title{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;color:var(--ink);margin:0 0 10px;text-align:center;justify-content:center}
+  .reasons-title::before,.reasons-title::after{content:"";flex:1;max-width:80px;border-top:1px solid var(--warm)}
+  .merits{display:grid;gap:10px;margin:0 0 18px}
+  @media (min-width:600px){.merits{grid-template-columns:1fr 1fr}}
+  .merit{position:relative;background:#f3ece0;border-radius:10px;padding:12px 14px 12px 52px}
+  .merit .mno{position:absolute;left:12px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;font-size:15px;line-height:28px;text-align:center}
+  .merit strong{display:block;color:var(--ink);font-size:16.5px;line-height:1.5;margin:2px 0 4px}
+  .merit p{font-size:15px;line-height:1.75;margin:0;color:var(--ink-soft)}
+  table.satin th:first-child{white-space:nowrap}
+  table.satin .nw{white-space:nowrap}
+  @media (max-width:480px){table.satin{font-size:14.5px}table.satin th,table.satin td{padding:8px 9px}}
+  table.satin tr:first-child th{text-align:center}
 
   dl.faq{margin:0}
   dl.faq dt{font-weight:700;margin-top:16px}
@@ -244,7 +260,7 @@
           <span class="mtxt">
             <strong>羽毛布団のリフォーム</strong>
             <span class="mprice">19,000円〜</span>
-            <span class="msub"><span class="nw">側生地：</span><wbr><span class="nw">サテン60・80・100、</span><wbr><span class="nw">テトロン</span><br><span class="nw">お取りに伺います</span><wbr><span class="nw">（都留市は無料）</span></span>
+            <span class="msub"><span class="nw">側生地は、</span><wbr><span class="nw">上質でなめらかな</span><wbr><span class="nw">超長綿など</span><br><span class="nw">羽毛はお好みに調整可能</span><wbr><span class="nw">（200gまで無料）</span></span>
           </span>
         </a>
         <a class="menu-card" href="#naoshi">
@@ -256,10 +272,10 @@
           </span>
         </a>
         <a class="menu-card" href="zabuton/">
-          <img class="contain" src="zabuton/img/menu-kiku.jpg" alt="菊の座布団カバー">
+          <img class="contain" src="zabuton/img/menu-kiku-2.jpg" alt="菊の座布団カバー">
           <span class="mtxt">
             <strong>仏前座布団カバー</strong>
-            <span class="msub"><span class="nw">柄・サイズ・</span><wbr><span class="nw">縫製のこだわり</span><br><span class="nw">（専用のページへ）</span></span>
+            <span class="msub"><span class="nw">柄・サイズ・</span><wbr><span class="nw">縫製のこだわり</span></span>
           </span>
         </a>
       </div>
@@ -281,8 +297,34 @@
 
     <div class="card" id="futon">
       <h3>羽毛布団のリフォーム</h3>
+      <div class="hook">
+        <p class="catch"><span class="nw">古くなった羽毛布団が、</span><wbr><span class="nw">ふっくら生まれ変わります。</span></p>
+        <p class="catch-sub">捨てる前に、ご相談ください。</p>
+      </div>
+      <p class="reasons-title">リフォームをおすすめする<wbr>4つの理由</p>
+      <div class="merits">
+        <div class="merit">
+          <span class="mno">1</span>
+          <strong>捨てる手間がいりません</strong>
+          <p>大きな羽毛布団は、捨てるのにも手間がかかります。リフォームなら、お使いの羽毛を生かして仕立て直すので、処分の手間が省けます。</p>
+        </div>
+        <div class="merit">
+          <span class="mno">2</span>
+          <strong>前より上質に仕上げられます</strong>
+          <p>側生地をなめらかなサテンにして、ダウン90%の羽毛を足せば、前よりも上質な布団に仕上げることもできます。</p>
+        </div>
+        <div class="merit">
+          <span class="mno">3</span>
+          <strong>暖かさをお好みに</strong>
+          <p>「もっと暖かく」「軽く」など、羽毛の量をご希望で調整できます。足し羽毛は200gまで料金に含みます。</p>
+        </div>
+        <div class="merit">
+          <span class="mno">4</span>
+          <strong><span class="nw">お見積りは無料、</span><wbr><span class="nw">約10日で仕上がり</span></strong>
+          <p>お電話でも、おおよその金額をお伝えします。お支払いは仕上がりのときで結構です。</p>
+        </div>
+      </div>
       <p>お使いの羽毛を取り出し、ふるいにかけて細かい羽根やホコリを取り除いて、新しい側生地にお仕立て直します。工場に出すのではなく、店で職人が仕立てています。</p>
-      <p>料金は下の表のとおりですので、<strong>お電話でもおおよそのお見積りをお伝えできます</strong>。お布団の大きさと、ご希望の側生地をお聞かせください。</p>
 
       <img class="photo" src="photo-feather.jpg" alt="羽毛布団のリフォームの作業風景">
 
@@ -296,7 +338,17 @@
       <p class="flow"><span>お電話・ご来店</span><span>お見積り</span><span>お預かり</span><span>お仕立て直し（約10日）</span><span>お渡し・お支払い</span></p>
       <p class="note">お取りに伺う場合は、引き取りの際にお見積りをして、仕上がりをお届けします。</p>
 
+      <h4>サテンの側生地は、ここがちがいます</h4>
+      <p>サテンは、糸を表に長く浮かせて織った生地です。ふつうの生地（平織り）は、糸を1本ずつ交互に織ります。</p>
+      <table class="satin">
+        <tr><th></th><th>サテン</th><th><span class="nw">ふつうの</span><wbr><span class="nw">生地</span></th></tr>
+        <tr><th>手ざわり</th><td>なめらか</td><td><span class="nw">さらっと</span></td></tr>
+        <tr><th>見た目</th><td><span class="nw">やわらかな</span><wbr><span class="nw">つや</span></td><td><span class="nw">つやは</span><wbr><span class="nw">控えめ</span></td></tr>
+        <tr><th>体へのなじみ</th><td><span class="nw">しなやかで、</span><wbr><span class="nw">なじみやすい</span></td><td><span class="nw">しっかり</span><wbr><span class="nw">している</span></td></tr>
+      </table>
+
       <h4>料金</h4>
+      <p>料金は下の表のとおりですので、<strong>お電話でもおおよそのお見積りをお伝えできます</strong>。お布団の大きさと、ご希望の側生地をお聞かせください。</p>
       <table class="price-futon">
         <tr><th>側生地</th><th>シングル</th><th>ダブル</th></tr>
         <tr><th>綿100%・100番（サテン）<span class="grade">最上質</span></th><td class="price">27,000円</td><td class="price">40,000円</td></tr>
