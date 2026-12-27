@@ -160,6 +160,17 @@
   .merit strong{display:block;color:var(--ink);font-size:16.5px;line-height:1.5;margin:2px 0 4px}
   .merit p{font-size:15px;line-height:1.75;margin:0;color:var(--ink-soft)}
   table.satin th:first-child{white-space:nowrap}
+  .sleep{border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:14px 16px;margin:14px 0 4px;background:#fff}
+  .sleep p{margin:0 0 10px}
+  .sleep .sleep-lead{font-weight:700;color:var(--accent);line-height:1.7}
+  .card .sleep ul{list-style:none;padding:0;margin:0 0 10px}
+  .sleep li{margin:0 0 8px;font-size:15px;line-height:1.75;color:var(--ink-soft)}
+  .sleep li strong{display:block;color:var(--ink);font-size:16px}
+  .sleep .sleep-end{font-weight:700;margin:0}
+  .card ul.satin-points{list-style:none;padding:0;margin:0 0 12px;display:grid;gap:8px}
+  @media (min-width:600px){.satin-points{grid-template-columns:1fr 1fr}}
+  .satin-points li{background:#f3ece0;border-radius:10px;padding:12px 14px;margin:0;font-size:15px;line-height:1.75;color:var(--ink-soft)}
+  .satin-points strong{display:block;color:var(--warm);font-size:16px;margin-bottom:2px}
   table.satin .nw{white-space:nowrap}
   @media (max-width:480px){table.satin{font-size:14.5px}table.satin th,table.satin td{padding:8px 9px}}
   table.satin tr:first-child th{text-align:center}
@@ -334,18 +345,34 @@
         <li>側生地は綿100%<span style="white-space:nowrap">（60番・80番・100番）</span>とテトロンからお選びいただけます</li>
       </ul>
 
-      <h4>お渡しまでの流れ</h4>
-      <p class="flow"><span>お電話・ご来店</span><span>お見積り</span><span>お預かり</span><span>お仕立て直し（約10日）</span><span>お渡し・お支払い</span></p>
-      <p class="note">お取りに伺う場合は、引き取りの際にお見積りをして、仕上がりをお届けします。</p>
-
-      <h4>サテンの側生地は、ここがちがいます</h4>
-      <p>サテンは、糸を表に長く浮かせて織った生地です。ふつうの生地（平織り）は、糸を1本ずつ交互に織ります。</p>
+      <h4>側生地は、超長綿（ちょうちょうめん）のサテン</h4>
+      <p>サテンの側生地（60番・80番・100番）には、すべて超長綿を使っています。超長綿は、綿の繊維の長さが約3.5cm以上ある、とくに長い綿です。とれる量が少ない、貴重な綿です。</p>
+      <ul class="satin-points">
+        <li><strong>なめらかな肌ざわり</strong>繊維が長いので、つなぎ目の少ない細い糸に紡げます。毛羽が少なく、肌の上をすべるようななめらかさです。</li>
+        <li><strong>上品なつや</strong>毛羽の少ない糸が、サテンの織り方で表にそろうので、光をきれいに返し、やわらかなつやが出ます。</li>
+        <li><strong>軽く、しなやか</strong>細い糸で織るので、生地が薄く軽く仕上がります。体にそって、やさしくなじみます。</li>
+        <li><strong>丈夫で、汗も吸う</strong>つなぎ目の少ない糸は切れにくく、生地も丈夫です。綿100%なので、汗をよく吸います。</li>
+      </ul>
       <table class="satin">
-        <tr><th></th><th>サテン</th><th><span class="nw">ふつうの</span><wbr><span class="nw">生地</span></th></tr>
+        <tr><th></th><th><span class="nw">超長綿の</span><wbr><span class="nw">サテン</span></th><th><span class="nw">ふつうの</span><wbr><span class="nw">綿の生地</span></th></tr>
+        <tr><th>繊維の長さ</th><td><span class="nw">約3.5cm以上</span></td><td><span class="nw">それより</span><wbr><span class="nw">短い</span></td></tr>
+        <tr><th>糸の毛羽</th><td>少ない</td><td><span class="nw">出やすい</span></td></tr>
+        <tr><th>織り方</th><td><span class="nw">糸を表に</span><wbr><span class="nw">長く浮かせる</span></td><td><span class="nw">糸を1本ずつ</span><wbr><span class="nw">交互に</span></td></tr>
         <tr><th>手ざわり</th><td>なめらか</td><td><span class="nw">さらっと</span></td></tr>
         <tr><th>見た目</th><td><span class="nw">やわらかな</span><wbr><span class="nw">つや</span></td><td><span class="nw">つやは</span><wbr><span class="nw">控えめ</span></td></tr>
-        <tr><th>体へのなじみ</th><td><span class="nw">しなやかで、</span><wbr><span class="nw">なじみやすい</span></td><td><span class="nw">しっかり</span><wbr><span class="nw">している</span></td></tr>
+        <tr><th>重さ・なじみ</th><td><span class="nw">軽く、</span><wbr><span class="nw">しなやか</span></td><td><span class="nw">しっかり</span><wbr><span class="nw">している</span></td></tr>
       </table>
+
+      <div class="sleep">
+        <p class="sleep-lead">睡眠は、人の三大欲求のひとつ。人生のおよそ3分の1は、眠っている時間といわれます。だからこそ、毎晩ふれる側生地の糸の細さにこだわっています。</p>
+        <p>60番・80番・100番は、糸の細さです。数字が大きいほど糸が細くなります。糸が細いと、寝ているあいだにこんなよさがあります。</p>
+        <ul>
+          <li><strong>体が軽い</strong>生地が薄く軽いので、体に重さがかかりにくく、寝返りもしやすくなります。</li>
+          <li><strong>すき間から冷えにくい</strong>しなやかな生地が体にそってなじむので、肩まわりなどにすき間ができにくく、暖かさが逃げにくくなります。</li>
+          <li><strong>肌ざわりが心地よい</strong>なめらかな生地なので、肌へのこすれが少なく、朝まで心地よく過ごせます。</li>
+        </ul>
+        <p class="sleep-end">その結果、毎晩より快適にお休みいただけます。</p>
+      </div>
 
       <h4>料金</h4>
       <p>料金は下の表のとおりですので、<strong>お電話でもおおよそのお見積りをお伝えできます</strong>。お布団の大きさと、ご希望の側生地をお聞かせください。</p>
@@ -358,6 +385,10 @@
         <tr><th>足し羽毛<span class="grade">200gを超えた分</span></th><td class="price" colspan="2">100gあたり 3,000円</td></tr>
       </table>
       <p class="note">価格はすべて税込です。生地や状態によって変わりますので、正確な金額はお持ちいただいてからお見積りします。<br>テトロンはポリエステルの生地のことです。軽くて丈夫で、お値段は一番お手頃です。ただ、夏は少し暑く感じ、においが出ることがあります。綿の生地は汗を吸いますので、一年中お使いになるなら綿100%の60番をおすすめしています。</p>
+
+      <h4>お渡しまでの流れ</h4>
+      <p class="flow"><span>お電話・ご来店</span><span>お見積り</span><span>お預かり</span><span>お仕立て直し（約10日）</span><span>お渡し・お支払い</span></p>
+      <p class="note">お取りに伺う場合は、引き取りの際にお見積りをして、仕上がりをお届けします。</p>
 
       <h4>足し羽毛は、ご希望で調整できます</h4>
       <p>足し羽毛は200gまで料金に含みます。実際にお足しする量は100gから300gほどのお布団が多く、200gを超えた分は100gあたり3,000円の追加となります。このことはお預かりのときにご説明し、最終的な金額はお渡しのときにお伝えいたします。足さなくてよいお布団もあります。</p>
