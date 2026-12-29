@@ -217,6 +217,9 @@
   .menu-card .msub{display:block;font-size:12.5px;color:var(--ink-soft)}
   .menu-card .nw{white-space:nowrap}
   .menu-card img.contain{object-fit:contain;background:#fff}
+  .menu-card img.bottom{object-position:center bottom}
+  .menu-card .mmore{display:block;margin-top:6px;font-size:14px;font-weight:700;color:var(--accent)}
+  .menu-card.more::after{display:none}
   @media (max-width:370px){
     .menu-card img{width:72px;height:64px}
     .menu-card .nw{white-space:normal}
@@ -267,11 +270,11 @@
       <p class="menu-title">サービス一覧</p>
       <div class="menu-cards">
         <a class="menu-card" href="#futon">
-          <img src="futon-menu-after.jpg" width="600" height="450" alt="リフォーム後の、ふっくらとした白い羽毛布団">
+          <img src="futon-menu-bed.jpg" width="800" height="600" alt="ベッドに掛けた、ふっくらとした白い羽毛布団">
           <span class="mtxt">
             <strong>羽毛布団のリフォーム</strong>
             <span class="mprice">19,000円〜</span>
-            <span class="msub"><span class="nw">側生地は、</span><wbr><span class="nw">上質でなめらかな</span><wbr><span class="nw">超長綿など</span><br><span class="nw">足し羽毛はお好みに調整可能</span></span>
+            <span class="msub"><span class="nw">足し羽毛はダウン90%</span><br><span class="nw">側生地は上質な超長綿のサテン</span><br><span class="nw">心地よい肌ざわりで</span><wbr><span class="nw">快適な睡眠を</span></span>
           </span>
         </a>
         <a class="menu-card" href="#naoshi">
@@ -282,11 +285,13 @@
             <span class="msub"><span class="nw">丈つめ・</span><wbr><span class="nw">ウエストの出し入れ・</span><wbr><span class="nw">ファスナーの交換など</span></span>
           </span>
         </a>
-        <a class="menu-card" href="zabuton/">
-          <img class="contain" src="zabuton/img/menu-kiku-2.jpg" alt="菊の座布団カバー">
+        <a class="menu-card more" href="zabuton/">
+          <img class="bottom" src="zabuton/img/menu-zabuton-butsuzen.jpg" width="720" height="600" alt="仏壇の前の畳に置いた、金襴の座布団カバー">
           <span class="mtxt">
             <strong>仏前座布団カバー</strong>
-            <span class="msub"><span class="nw">柄・サイズ・</span><wbr><span class="nw">縫製のこだわり</span></span>
+            <span class="mprice"><span class="nw">法事・法要の</span><wbr><span class="nw">お坊さん用に</span></span>
+            <span class="msub"><span class="nw">いざという時にも</span><br><span class="nw">座布団にかぶせるだけ</span></span>
+            <span class="mmore">商品を見る ›</span>
           </span>
         </a>
       </div>
