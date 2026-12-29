@@ -61,6 +61,7 @@
     margin:0;
     background:var(--paper);
     color:var(--ink);
+    font-weight:700;
     font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic Medium","Yu Gothic",Meiryo,system-ui,sans-serif;
     line-height:1.8;
     font-size:17px;
@@ -102,7 +103,7 @@
     font-size:21px;font-weight:700;letter-spacing:.04em;
     box-shadow:0 2px 0 rgba(0,0,0,.12);
   }
-  .callbtn small{display:block;font-size:13px;font-weight:400;opacity:.85;letter-spacing:.02em;margin-top:2px}
+  .callbtn small{display:block;font-size:13px;font-weight:700;opacity:.85;letter-spacing:.02em;margin-top:2px}
   .mailbtn,.mapbtn{display:block;margin-top:10px;background:var(--card);color:var(--accent);border:2px solid var(--accent);text-decoration:none;border-radius:12px;padding:12px 20px;font-size:17px;font-weight:700;text-align:center}
 
   /* ---- sections ---- */
@@ -214,7 +215,7 @@
   .menu-card .mtxt{flex:1;min-width:0;line-height:1.55}
   .menu-card strong{display:block;font-size:17px;color:var(--accent)}
   .menu-card .mprice{display:block;font-size:16px;font-weight:700}
-  .menu-card .msub{display:block;font-size:12.5px;color:var(--ink-soft)}
+  .menu-card .msub{display:block;font-size:12.5px;font-weight:700;color:var(--ink-soft)}
   .menu-card .nw{white-space:nowrap}
   .menu-card img.contain{object-fit:contain;background:#fff}
   .menu-card img.bottom{object-position:center bottom}
@@ -224,10 +225,9 @@
     .menu-card img{width:72px;height:64px}
     .menu-card .nw{white-space:normal}
   }
-  .menu-card::after{content:"›";font-size:26px;line-height:1;color:var(--accent);flex:none}
+  .menu-card::after{content:"›";font-size:26px;font-weight:400;line-height:1;color:var(--accent);flex:none}
   .menu-links{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
   .menu-links a{display:block;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 8px;font-size:15px;font-weight:700;color:var(--accent);text-decoration:none}
-  .menu .tax{font-size:12.5px;color:var(--ink-soft);text-align:center;margin:10px 0 0}
   @media (min-width:640px){
     .menu-cards{grid-template-columns:repeat(3,minmax(0,1fr))}
     .menu-card{flex-direction:column;align-items:stretch;gap:8px;padding:0 0 12px;overflow:hidden}
@@ -242,7 +242,7 @@
   /* 羽毛の料金表：1列目を広げて折り返しを減らす（以降の指定に負けないよう末尾に置く） */
   .price-futon{table-layout:fixed}
   .price-futon th:first-child{width:44%}
-  .price-futon .grade{display:block;font-weight:400;font-size:13px;color:var(--ink-soft);margin-top:1px}
+  .price-futon .grade{display:block;font-weight:700;font-size:13px;color:var(--ink-soft);margin-top:1px}
   @media (max-width:430px){
     table{font-size:15px}
     th,td{padding:8px 9px}
@@ -299,7 +299,6 @@
         <a href="#shop">店舗のご案内</a>
         <a href="#contact">お問い合わせ</a>
       </div>
-      <p class="tax">価格はすべて税込です</p>
     </nav>
   </div>
 </header>

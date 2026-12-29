@@ -36,6 +36,7 @@
     margin:0;
     background:var(--paper);
     color:var(--ink);
+    font-weight:700;
     font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho","YuMincho",serif;
     line-height:1.8;
     font-size:17px;
@@ -60,7 +61,7 @@
   .hero img{width:100%}
   .hero h1{font-size:21px;line-height:1.7;letter-spacing:.03em;margin:22px 0 10px}
   .hero h1 span{display:block}
-  .hero h1,.closing p{word-break:keep-all;overflow-wrap:anywhere}
+  .hero h1,.hero .sub,.closing p{word-break:keep-all;overflow-wrap:anywhere}
   .hero .sub{margin:0;font-weight:700;color:var(--warm)}
   @media (min-width:700px){
     .hero{padding:24px 20px 36px}
@@ -73,7 +74,7 @@
   .items{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:32px 0}
   .grid{display:grid;grid-template-columns:1fr;gap:20px}
   @media (min-width:600px){.grid{grid-template-columns:1fr 1fr;gap:24px}}
-  .pcard{background:#fff;border:1px solid #e6e6e6;border-radius:10px;display:flex;flex-direction:column;overflow:hidden}
+  .pcard{background:#fff;border:2px solid var(--accent);border-radius:10px;display:flex;flex-direction:column;overflow:hidden}
   .pcard .pimg{background:#fff;padding:14px;border-bottom:1px solid #eeeeee}
   .pcard .pimg img{width:100%;aspect-ratio:1/1;object-fit:contain}
   .pcard .pbody{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
@@ -81,7 +82,9 @@
   .pcard p{font-size:15px;line-height:1.75;color:var(--ink-soft);margin:0 0 12px}
   .spec{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
   .spec th,.spec td{border-top:1px solid #eeeeee;padding:7px 0;text-align:left;vertical-align:top}
-  .spec th{width:4.5em;color:var(--ink-soft);font-weight:400}
+  .spec th{color:var(--ink-soft);font-weight:700}
+  .spec th:first-child,.spec td:first-child{padding-right:18px}
+  .spec tr+tr td{border-top:0;padding-top:0}
   .amzbtn{
     margin-top:auto;display:block;text-align:center;text-decoration:none;
     background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:16px;
@@ -95,6 +98,9 @@
     padding-left:12px;border-left:4px solid var(--warm);
   }
   p{margin:0 0 14px}
+
+  .kabuse-img{display:block;width:100%;height:auto;border-radius:10px;margin:0 0 14px}
+  .hero .sub a{color:var(--accent)}
 
   /* ---- ③ こだわり ---- */
   .pair{display:grid;grid-template-columns:1fr;gap:12px;margin:0 0 18px}
@@ -119,7 +125,7 @@
     font-size:21px;font-weight:700;letter-spacing:.04em;
     box-shadow:0 2px 0 rgba(0,0,0,.12);margin-top:18px;
   }
-  .callbtn small{display:block;font-size:13px;font-weight:400;opacity:.85;letter-spacing:.02em;margin-top:2px}
+  .callbtn small{display:block;font-size:13px;font-weight:700;opacity:.85;letter-spacing:.02em;margin-top:2px}
   .mailbtn,.mapbtn{display:block;margin-top:10px;background:var(--card);color:var(--accent);border:2px solid var(--accent);text-decoration:none;border-radius:12px;padding:12px 20px;font-size:17px;font-weight:700;text-align:center}
   .info{width:100%;border-collapse:collapse;margin-top:18px;font-size:16px}
   .info th{width:7em;text-align:left;font-weight:700;border-bottom:1px solid var(--line);vertical-align:top;padding:12px 0}
@@ -151,9 +157,18 @@
   <img src="img/hero-butsudan.jpg" width="1024" height="544" alt="仏壇の前に置いた金襴の座布団カバー。画像の文字：仏前座布団カバー　上品な金襴の美しさで、大切な空間をより一層格調高く">
   <div class="wrap">
     <h1><span>仏壇の前に、<wbr>上品な金襴の座布団カバーを。</span><span>山梨県都留市の小俣通商が、<wbr>一枚ずつ縫っています。</span></h1>
-    <p class="sub">サイズ・枚数のご相談は、店頭で承ります。</p>
+    <p class="sub">当店で、<wbr>縫製を行っております。<br>お好みのサイズ・枚数など、<wbr>できる範囲で<wbr>ご相談を承ります。<br><a href="#soudan">お問い合わせ</a>いただくか、<wbr>当店へお越しください。</p>
   </div>
 </div>
+
+<!-- ①の下 いつもの座布団に、かぶせるだけ -->
+<section class="block">
+  <div class="wrap">
+    <h2>いつもの座布団に、かぶせるだけ</h2>
+    <img class="kabuse-img" src="img/kabuseru.jpg" width="1200" height="800" alt="座布団カバーのファスナーを開けて、手で座布団を入れているところ">
+    <p>お手持ちの座布団を入れて、ファスナーを閉めるだけ。法事・法要のときも、すぐにお使いいただけます。使わないときは、カバーだけをたたんでしまえるので、かさばりません。</p>
+  </div>
+</section>
 
 <!-- ② 柄のカード -->
 <section class="items">
@@ -166,8 +181,8 @@
           <h3>唐草牡丹</h3>
           <p>金糸で唐草と牡丹を織りなした、細やかな柄の金襴です。</p>
           <table class="spec">
-            <tr><th>サイズ</th><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td></tr>
-            <tr><th>角房</th><td>付き・無し</td></tr>
+            <tr><th>サイズ</th><th>角房</th></tr>
+            <tr><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td><td>付き・無し</td></tr>
           </table>
           <a class="amzbtn" href="https://www.amazon.co.jp/dp/B0HFDLZ6BZ" target="_blank" rel="noopener">Amazonで見る</a>
         </div>
@@ -179,8 +194,8 @@
           <h3>菊</h3>
           <p>金糸で菊の丸紋を織りなした金襴です。</p>
           <table class="spec">
-            <tr><th>サイズ</th><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td></tr>
-            <tr><th>角房</th><td>付き・無し</td></tr>
+            <tr><th>サイズ</th><th>角房</th></tr>
+            <tr><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td><td>付き・無し</td></tr>
           </table>
           <a class="amzbtn" href="https://www.amazon.co.jp/dp/B0HMF9N4HB" target="_blank" rel="noopener">Amazonで見る</a>
         </div>
@@ -192,8 +207,8 @@
           <h3>唐草牡丹</h3>
           <p>紫の地に金糸で、大ぶりの牡丹と唐草を織りなしました。</p>
           <table class="spec">
-            <tr><th>サイズ</th><td>銘仙判 55×59cm<br>八端判 59×63cm<br>（大判はなし）</td></tr>
-            <tr><th>角房</th><td>付き・無し</td></tr>
+            <tr><th>サイズ</th><th>角房</th></tr>
+            <tr><td>銘仙判 55×59cm<br>八端判 59×63cm<br>（大判はなし）</td><td>付き・無し</td></tr>
           </table>
           <a class="amzbtn" href="https://www.amazon.co.jp/dp/B0HLZSW7SG" target="_blank" rel="noopener">Amazonで見る</a>
         </div>
@@ -205,8 +220,8 @@
           <h3>金なし紫</h3>
           <p>金糸を使わず、紫の地に唐草牡丹を同系色で織り出した、落ち着いた一枚です。</p>
           <table class="spec">
-            <tr><th>サイズ</th><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td></tr>
-            <tr><th>角房</th><td>付き・無し</td></tr>
+            <tr><th>サイズ</th><th>角房</th></tr>
+            <tr><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td><td>付き・無し</td></tr>
           </table>
           <a class="amzbtn" href="https://www.amazon.co.jp/dp/B0HQ1HKNN9" target="_blank" rel="noopener">Amazonで見る</a>
         </div>
@@ -217,8 +232,8 @@
         <div class="pbody">
           <h3>唐草牡丹</h3>
           <table class="spec">
-            <tr><th>サイズ</th><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td></tr>
-            <tr><th>角房</th><td>付き・無し</td></tr>
+            <tr><th>サイズ</th><th>角房</th></tr>
+            <tr><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td><td>付き・無し</td></tr>
           </table>
           <a class="amzbtn" href="https://www.amazon.co.jp/dp/B0HV25RLS4" target="_blank" rel="noopener">Amazonで見る</a>
         </div>
@@ -229,8 +244,8 @@
         <div class="pbody">
           <h3>菊</h3>
           <table class="spec">
-            <tr><th>サイズ</th><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td></tr>
-            <tr><th>角房</th><td>付き・無し</td></tr>
+            <tr><th>サイズ</th><th>角房</th></tr>
+            <tr><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td><td>付き・無し</td></tr>
           </table>
           <a class="amzbtn" href="https://www.amazon.co.jp/dp/B0HV27QW2Q" target="_blank" rel="noopener">Amazonで見る</a>
         </div>
@@ -241,8 +256,8 @@
         <div class="pbody">
           <h3>菊</h3>
           <table class="spec">
-            <tr><th>サイズ</th><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td></tr>
-            <tr><th>角房</th><td>付き・無し</td></tr>
+            <tr><th>サイズ</th><th>角房</th></tr>
+            <tr><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td><td>付き・無し</td></tr>
           </table>
           <a class="amzbtn" href="https://www.amazon.co.jp/dp/B0HV29H3Z4" target="_blank" rel="noopener">Amazonで見る</a>
         </div>
@@ -294,7 +309,7 @@
 </section>
 
 <!-- ④ サイズ・枚数のご相談（連絡先はトップページと同じ内容） -->
-<section class="block">
+<section class="block" id="soudan">
   <div class="wrap">
     <h2>サイズ・枚数のご相談</h2>
     <p>Amazonでは決まったサイズのみの販売です。店では生地から縫うので、サイズ・枚数をご相談いただけます。電話・メール・ご来店で承ります。</p>
