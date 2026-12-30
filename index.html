@@ -3,6 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function(){try{
+  var q=location.search;
+  if(/[?&]me=1(&|$)/.test(q)) localStorage.setItem('no_ga','1');
+  if(/[?&]me=0(&|$)/.test(q)) localStorage.removeItem('no_ga');
+  if(localStorage.getItem('no_ga')==='1') window['ga-disable-G-6THJJHT4PP']=true;
+}catch(e){}})();
+</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6THJJHT4PP"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
