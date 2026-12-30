@@ -75,16 +75,26 @@
   .grid{display:grid;grid-template-columns:1fr;gap:20px}
   @media (min-width:600px){.grid{grid-template-columns:1fr 1fr;gap:24px}}
   .pcard{background:#fff;border:2px solid var(--accent);border-radius:10px;display:flex;flex-direction:column;overflow:hidden}
+  .pcard .phead{padding:16px 18px 12px;border-bottom:1px solid #eeeeee}
+  .pcard .phead p{margin:0}
   .pcard .pimg{background:#fff;padding:14px;border-bottom:1px solid #eeeeee}
   .pcard .pimg img{width:100%;aspect-ratio:1/1;object-fit:contain}
-  .pcard .pbody{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
-  .pcard h3{font-size:19px;margin:0 0 6px}
+  .pcard .pbody{padding:14px 18px 18px;display:flex;flex-direction:column;flex:1}
+  /* PCで横に並んだ商品の、写真の高さをそろえる */
+  @media (min-width:600px){
+    @supports (grid-template-rows:subgrid){
+      .pcard{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0}
+    }
+  }
+  .pcard h3{font-size:19px;margin:0}
+  .pcard .phead h3+p{margin-top:6px}
   .pcard p{font-size:15px;line-height:1.75;color:var(--ink-soft);margin:0 0 12px}
   .spec{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
-  .spec th,.spec td{border-top:1px solid #eeeeee;padding:7px 0;text-align:left;vertical-align:top}
+  .spec th,.spec td{padding:7px 0;text-align:left;vertical-align:top}
   .spec th{color:var(--ink-soft);font-weight:700}
   .spec th:first-child,.spec td:first-child{padding-right:18px}
-  .spec tr+tr td{border-top:0;padding-top:0}
+  .spec tr:first-child th{padding-top:0}
+  .spec tr+tr td{padding-top:0}
   .amzbtn{
     margin-top:auto;display:block;text-align:center;text-decoration:none;
     background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:16px;
@@ -100,6 +110,11 @@
   p{margin:0 0 14px}
 
   .kabuse-img{display:block;width:100%;height:auto;border-radius:10px;margin:0 0 14px}
+  .kabuse-txt{word-break:keep-all;overflow-wrap:anywhere}
+  .kabuse-txt .nw{white-space:nowrap}
+  .sizes{list-style:none;margin:4px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .sizes li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 4px;text-align:center;font-size:15px;line-height:1.5}
+  .sizes b{display:block;font-size:16px;color:var(--accent)}
   .hero .sub a{color:var(--accent)}
 
   /* ---- ③ こだわり ---- */
@@ -166,7 +181,12 @@
   <div class="wrap">
     <h2>いつもの座布団に、かぶせるだけ</h2>
     <img class="kabuse-img" src="img/kabuseru.jpg" width="1200" height="800" alt="座布団カバーのファスナーを開けて、手で座布団を入れているところ">
-    <p>お手持ちの座布団を入れて、ファスナーを閉めるだけ。法事・法要のときも、すぐにお使いいただけます。使わないときは、カバーだけをたたんでしまえるので、かさばりません。</p>
+    <p class="kabuse-txt">お手持ちの座布団を入れて、<wbr>ファスナーを閉めるだけ。<wbr><span class="nw">法事・法要に</span>すぐ使えて、<wbr>使わないときは<wbr>たたんでしまえます。</p>
+    <ul class="sizes">
+      <li><b>銘仙判</b>55×59cm</li>
+      <li><b>八端判</b>59×63cm</li>
+      <li><b>大判</b>67×68cm</li>
+    </ul>
   </div>
 </section>
 
@@ -176,10 +196,12 @@
     <div class="grid">
 
       <article class="pcard">
-        <div class="pimg"><img src="img/gara-karakusa-botan-kokyu.jpg" width="679" height="710" loading="lazy" alt="唐草牡丹の座布団カバー。金糸で唐草と牡丹を細かく織りなした金襴の柄"></div>
-        <div class="pbody">
+        <div class="phead">
           <h3>唐草牡丹</h3>
           <p>金糸で唐草と牡丹を織りなした、細やかな柄の金襴です。</p>
+        </div>
+        <div class="pimg"><img src="img/gara-karakusa-botan-kokyu.jpg" width="679" height="710" loading="lazy" alt="唐草牡丹の座布団カバー。金糸で唐草と牡丹を細かく織りなした金襴の柄"></div>
+        <div class="pbody">
           <table class="spec">
             <tr><th>サイズ</th><th>角房</th></tr>
             <tr><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td><td>付き・無し</td></tr>
@@ -189,10 +211,12 @@
       </article>
 
       <article class="pcard">
-        <div class="pimg"><img src="img/gara-kiku.jpg" width="900" height="988" loading="lazy" alt="菊の座布団カバー。金糸で菊の丸紋を織りなした金襴の柄"></div>
-        <div class="pbody">
+        <div class="phead">
           <h3>菊</h3>
           <p>金糸で菊の丸紋を織りなした金襴です。</p>
+        </div>
+        <div class="pimg"><img src="img/gara-kiku.jpg" width="900" height="988" loading="lazy" alt="菊の座布団カバー。金糸で菊の丸紋を織りなした金襴の柄"></div>
+        <div class="pbody">
           <table class="spec">
             <tr><th>サイズ</th><th>角房</th></tr>
             <tr><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td><td>付き・無し</td></tr>
@@ -202,10 +226,12 @@
       </article>
 
       <article class="pcard">
-        <div class="pimg"><img src="img/gara-karakusa-botan.jpg" width="900" height="900" loading="lazy" alt="唐草牡丹の座布団カバー。紫の地に金糸で、大ぶりの牡丹と唐草を織りなした金襴の柄"></div>
-        <div class="pbody">
+        <div class="phead">
           <h3>唐草牡丹</h3>
           <p>紫の地に金糸で、大ぶりの牡丹と唐草を織りなしました。</p>
+        </div>
+        <div class="pimg"><img src="img/gara-karakusa-botan.jpg" width="900" height="900" loading="lazy" alt="唐草牡丹の座布団カバー。紫の地に金糸で、大ぶりの牡丹と唐草を織りなした金襴の柄"></div>
+        <div class="pbody">
           <table class="spec">
             <tr><th>サイズ</th><th>角房</th></tr>
             <tr><td>銘仙判 55×59cm<br>八端判 59×63cm<br>（大判はなし）</td><td>付き・無し</td></tr>
@@ -215,10 +241,12 @@
       </article>
 
       <article class="pcard">
-        <div class="pimg"><img src="img/gara-kinnashi-murasaki.jpg" width="900" height="863" loading="lazy" alt="金なし紫の座布団カバー。金糸を使わず、紫の地に唐草牡丹を同系色で織り出した柄"></div>
-        <div class="pbody">
+        <div class="phead">
           <h3>金なし紫</h3>
           <p>金糸を使わず、紫の地に唐草牡丹を同系色で織り出した、落ち着いた一枚です。</p>
+        </div>
+        <div class="pimg"><img src="img/gara-kinnashi-murasaki.jpg" width="900" height="863" loading="lazy" alt="金なし紫の座布団カバー。金糸を使わず、紫の地に唐草牡丹を同系色で織り出した柄"></div>
+        <div class="pbody">
           <table class="spec">
             <tr><th>サイズ</th><th>角房</th></tr>
             <tr><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td><td>付き・無し</td></tr>
@@ -228,9 +256,11 @@
       </article>
 
       <article class="pcard">
+        <div class="phead">
+          <h3>唐草牡丹</h3>
+        </div>
         <div class="pimg"><img src="img/gara-karakusa-botan-2.jpg" width="900" height="900" loading="lazy" alt="唐草牡丹の座布団カバー"></div>
         <div class="pbody">
-          <h3>唐草牡丹</h3>
           <table class="spec">
             <tr><th>サイズ</th><th>角房</th></tr>
             <tr><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td><td>付き・無し</td></tr>
@@ -240,9 +270,11 @@
       </article>
 
       <article class="pcard">
+        <div class="phead">
+          <h3>菊</h3>
+        </div>
         <div class="pimg"><img src="img/gara-kiku-3.jpg" width="900" height="900" loading="lazy" alt="菊の座布団カバー"></div>
         <div class="pbody">
-          <h3>菊</h3>
           <table class="spec">
             <tr><th>サイズ</th><th>角房</th></tr>
             <tr><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td><td>付き・無し</td></tr>
@@ -252,9 +284,11 @@
       </article>
 
       <article class="pcard">
+        <div class="phead">
+          <h3>菊</h3>
+        </div>
         <div class="pimg"><img src="img/gara-kiku-2.jpg" width="900" height="900" loading="lazy" alt="菊の座布団カバー"></div>
         <div class="pbody">
-          <h3>菊</h3>
           <table class="spec">
             <tr><th>サイズ</th><th>角房</th></tr>
             <tr><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td><td>付き・無し</td></tr>
