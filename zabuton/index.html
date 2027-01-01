@@ -111,12 +111,22 @@ document.addEventListener('click', function(e){
   .pcard h3{font-size:19px;margin:0}
   .pcard .phead h3+p{margin-top:6px}
   .pcard p{font-size:15px;line-height:1.75;color:var(--ink-soft);margin:0 0 12px}
-  .spec{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 16px}
-  .spec th,.spec td{padding:7px 0;text-align:left;vertical-align:top}
-  .spec th{color:var(--ink-soft);font-weight:700}
-  .spec th:first-child,.spec td:first-child{padding-right:18px}
-  .spec tr:first-child th{padding-top:0}
-  .spec tr+tr td{padding-top:0}
+  /* サイズと角房を選ぶと値段が出る */
+  .pick{margin:0 0 16px}
+  .pick fieldset{border:0;margin:0 0 12px;padding:0;min-width:0}
+  .pick legend{padding:0;margin:0 0 6px;font-size:14px;color:var(--ink-soft)}
+  .pick .opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .pick .two{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pick label{position:relative;display:block;cursor:pointer}
+  .pick input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+  .pick span{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;min-height:44px;padding:6px 2px;border:1px solid var(--line);border-radius:8px;background:#fff;font-size:15px;line-height:1.4}
+  .pick span small{font-size:12px;color:var(--ink-soft)}
+  .pick input:checked+span{border-color:var(--accent);background:#e9f0f3;box-shadow:inset 0 0 0 1px var(--accent)}
+  .pick input:focus-visible+span{outline:3px solid var(--warm);outline-offset:2px}
+  .pick input:disabled+span{background:#f5f2ec;color:#8a8178;border-style:dashed}
+  .pcard .pick .price{margin:0;font-size:16px;line-height:1.4;color:var(--ink)}
+  .pick .price b{font-size:27px;letter-spacing:.02em}
+  .pick .price small{margin-left:10px;font-size:13px;color:var(--ink-soft)}
   .amzbtn{
     margin-top:auto;display:block;text-align:center;text-decoration:none;
     background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:16px;
@@ -232,11 +242,19 @@ document.addEventListener('click', function(e){
         </div>
         <div class="pimg"><img src="img/gara-karakusa-botan-kokyu.jpg" width="679" height="710" loading="lazy" alt="唐草牡丹の座布団カバー。金糸で唐草と牡丹を細かく織りなした金襴の柄"></div>
         <div class="pbody">
-          <table class="spec">
-            <tr><th>サイズ</th><th>角房</th></tr>
-            <tr><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td><td>付き・無し</td></tr>
-          </table>
-          <a class="amzbtn" href="https://www.amazon.co.jp/dp/B0HFDLZ6BZ" target="_blank" rel="noopener">Amazonで見る</a>
+          <div class="pick" data-items="2730:B0D3JD19FR,2680:B0D3JC13Y3|2830:B0D3JCXFLW,2780:B0D3JD6W4M|3680:B0HTK99F97,3630:B0HTKDHKWC">
+            <fieldset><legend>サイズ</legend><div class="opts">
+              <label><input type="radio" name="size1" value="0" checked><span>銘仙判<small>55×59cm</small></span></label>
+              <label><input type="radio" name="size1" value="1"><span>八端判<small>59×63cm</small></span></label>
+              <label><input type="radio" name="size1" value="2"><span>大判<small>67×68cm</small></span></label>
+            </div></fieldset>
+            <fieldset><legend>角房</legend><div class="opts two">
+              <label><input type="radio" name="fusa1" value="0" checked><span>付き</span></label>
+              <label><input type="radio" name="fusa1" value="1"><span>無し</span></label>
+            </div></fieldset>
+            <p class="price" aria-live="polite"><b>2,730</b>円<small>税込・送料無料</small></p>
+          </div>
+          <a class="amzbtn" href="https://www.amazon.co.jp/dp/B0D3JD19FR?th=1&amp;psc=1" target="_blank" rel="noopener">Amazonで見る</a>
         </div>
       </article>
 
@@ -247,11 +265,19 @@ document.addEventListener('click', function(e){
         </div>
         <div class="pimg"><img src="img/gara-kiku.jpg" width="900" height="988" loading="lazy" alt="菊の座布団カバー。金糸で菊の丸紋を織りなした金襴の柄"></div>
         <div class="pbody">
-          <table class="spec">
-            <tr><th>サイズ</th><th>角房</th></tr>
-            <tr><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td><td>付き・無し</td></tr>
-          </table>
-          <a class="amzbtn" href="https://www.amazon.co.jp/dp/B0HMF9N4HB" target="_blank" rel="noopener">Amazonで見る</a>
+          <div class="pick" data-items="2730:B0D3JHV6ZD,2680:B0D3JHDP6H|2830:B0D3JJ1C4J,2780:B0D3KLRXQ9|3680:B0HTK79GFZ,3630:B0HTKC5RH6">
+            <fieldset><legend>サイズ</legend><div class="opts">
+              <label><input type="radio" name="size2" value="0" checked><span>銘仙判<small>55×59cm</small></span></label>
+              <label><input type="radio" name="size2" value="1"><span>八端判<small>59×63cm</small></span></label>
+              <label><input type="radio" name="size2" value="2"><span>大判<small>67×68cm</small></span></label>
+            </div></fieldset>
+            <fieldset><legend>角房</legend><div class="opts two">
+              <label><input type="radio" name="fusa2" value="0" checked><span>付き</span></label>
+              <label><input type="radio" name="fusa2" value="1"><span>無し</span></label>
+            </div></fieldset>
+            <p class="price" aria-live="polite"><b>2,730</b>円<small>税込・送料無料</small></p>
+          </div>
+          <a class="amzbtn" href="https://www.amazon.co.jp/dp/B0D3JHV6ZD?th=1&amp;psc=1" target="_blank" rel="noopener">Amazonで見る</a>
         </div>
       </article>
 
@@ -262,11 +288,19 @@ document.addEventListener('click', function(e){
         </div>
         <div class="pimg"><img src="img/gara-karakusa-botan.jpg" width="900" height="900" loading="lazy" alt="唐草牡丹の座布団カバー。紫の地に金糸で、大ぶりの牡丹と唐草を織りなした金襴の柄"></div>
         <div class="pbody">
-          <table class="spec">
-            <tr><th>サイズ</th><th>角房</th></tr>
-            <tr><td>銘仙判 55×59cm<br>八端判 59×63cm<br>（大判はなし）</td><td>付き・無し</td></tr>
-          </table>
-          <a class="amzbtn" href="https://www.amazon.co.jp/dp/B0HLZSW7SG" target="_blank" rel="noopener">Amazonで見る</a>
+          <div class="pick" data-items="2730:B0HLZSF4NJ,2680:B0HLZT1XDD|2830:B0HLZPFYD7,2780:B0HLZRN2GQ|">
+            <fieldset><legend>サイズ</legend><div class="opts">
+              <label><input type="radio" name="size3" value="0" checked><span>銘仙判<small>55×59cm</small></span></label>
+              <label><input type="radio" name="size3" value="1"><span>八端判<small>59×63cm</small></span></label>
+              <label><input type="radio" name="size3" value="2" disabled><span>大判<small>なし</small></span></label>
+            </div></fieldset>
+            <fieldset><legend>角房</legend><div class="opts two">
+              <label><input type="radio" name="fusa3" value="0" checked><span>付き</span></label>
+              <label><input type="radio" name="fusa3" value="1"><span>無し</span></label>
+            </div></fieldset>
+            <p class="price" aria-live="polite"><b>2,730</b>円<small>税込・送料無料</small></p>
+          </div>
+          <a class="amzbtn" href="https://www.amazon.co.jp/dp/B0HLZSF4NJ?th=1&amp;psc=1" target="_blank" rel="noopener">Amazonで見る</a>
         </div>
       </article>
 
@@ -277,11 +311,19 @@ document.addEventListener('click', function(e){
         </div>
         <div class="pimg"><img src="img/gara-kinnashi-murasaki.jpg" width="900" height="863" loading="lazy" alt="金なし紫の座布団カバー。金糸を使わず、紫の地に唐草牡丹を同系色で織り出した柄"></div>
         <div class="pbody">
-          <table class="spec">
-            <tr><th>サイズ</th><th>角房</th></tr>
-            <tr><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td><td>付き・無し</td></tr>
-          </table>
-          <a class="amzbtn" href="https://www.amazon.co.jp/dp/B0HQ1HKNN9" target="_blank" rel="noopener">Amazonで見る</a>
+          <div class="pick" data-items="2980:B0HQ1WN8XL,2930:B0HQ1H548C|3080:B0HQ1V3Y3L,3030:B0HQ1SFWNZ|3280:B0HQ1XQWWV,3230:B0HQ1HHYM9">
+            <fieldset><legend>サイズ</legend><div class="opts">
+              <label><input type="radio" name="size4" value="0" checked><span>銘仙判<small>55×59cm</small></span></label>
+              <label><input type="radio" name="size4" value="1"><span>八端判<small>59×63cm</small></span></label>
+              <label><input type="radio" name="size4" value="2"><span>大判<small>67×68cm</small></span></label>
+            </div></fieldset>
+            <fieldset><legend>角房</legend><div class="opts two">
+              <label><input type="radio" name="fusa4" value="0" checked><span>付き</span></label>
+              <label><input type="radio" name="fusa4" value="1"><span>無し</span></label>
+            </div></fieldset>
+            <p class="price" aria-live="polite"><b>2,980</b>円<small>税込・送料無料</small></p>
+          </div>
+          <a class="amzbtn" href="https://www.amazon.co.jp/dp/B0HQ1WN8XL?th=1&amp;psc=1" target="_blank" rel="noopener">Amazonで見る</a>
         </div>
       </article>
 
@@ -291,11 +333,19 @@ document.addEventListener('click', function(e){
         </div>
         <div class="pimg"><img src="img/gara-karakusa-botan-2.jpg" width="900" height="900" loading="lazy" alt="唐草牡丹の座布団カバー"></div>
         <div class="pbody">
-          <table class="spec">
-            <tr><th>サイズ</th><th>角房</th></tr>
-            <tr><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td><td>付き・無し</td></tr>
-          </table>
-          <a class="amzbtn" href="https://www.amazon.co.jp/dp/B0HV25RLS4" target="_blank" rel="noopener">Amazonで見る</a>
+          <div class="pick" data-items="5950:B0HV27B6VC,5900:B0HV25YP5S|6050:B0HV22ZP3W,6000:B0HV2684QL|6150:B0HV25RLS4,6100:B0HV23Y829">
+            <fieldset><legend>サイズ</legend><div class="opts">
+              <label><input type="radio" name="size5" value="0" checked><span>銘仙判<small>55×59cm</small></span></label>
+              <label><input type="radio" name="size5" value="1"><span>八端判<small>59×63cm</small></span></label>
+              <label><input type="radio" name="size5" value="2"><span>大判<small>67×68cm</small></span></label>
+            </div></fieldset>
+            <fieldset><legend>角房</legend><div class="opts two">
+              <label><input type="radio" name="fusa5" value="0" checked><span>付き</span></label>
+              <label><input type="radio" name="fusa5" value="1"><span>無し</span></label>
+            </div></fieldset>
+            <p class="price" aria-live="polite"><b>5,950</b>円<small>税込・送料無料</small></p>
+          </div>
+          <a class="amzbtn" href="https://www.amazon.co.jp/dp/B0HV27B6VC?th=1&amp;psc=1" target="_blank" rel="noopener">Amazonで見る</a>
         </div>
       </article>
 
@@ -305,11 +355,19 @@ document.addEventListener('click', function(e){
         </div>
         <div class="pimg"><img src="img/gara-kiku-3.jpg" width="900" height="900" loading="lazy" alt="菊の座布団カバー"></div>
         <div class="pbody">
-          <table class="spec">
-            <tr><th>サイズ</th><th>角房</th></tr>
-            <tr><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td><td>付き・無し</td></tr>
-          </table>
-          <a class="amzbtn" href="https://www.amazon.co.jp/dp/B0HV27QW2Q" target="_blank" rel="noopener">Amazonで見る</a>
+          <div class="pick" data-items="5950:B0HV26XCPL,5900:B0HV1Z5WTN|6050:B0HV27C3XQ,6000:B0HV21XBK2|6150:B0HV24W3TN,6100:B0HV27QW2Q">
+            <fieldset><legend>サイズ</legend><div class="opts">
+              <label><input type="radio" name="size6" value="0" checked><span>銘仙判<small>55×59cm</small></span></label>
+              <label><input type="radio" name="size6" value="1"><span>八端判<small>59×63cm</small></span></label>
+              <label><input type="radio" name="size6" value="2"><span>大判<small>67×68cm</small></span></label>
+            </div></fieldset>
+            <fieldset><legend>角房</legend><div class="opts two">
+              <label><input type="radio" name="fusa6" value="0" checked><span>付き</span></label>
+              <label><input type="radio" name="fusa6" value="1"><span>無し</span></label>
+            </div></fieldset>
+            <p class="price" aria-live="polite"><b>5,950</b>円<small>税込・送料無料</small></p>
+          </div>
+          <a class="amzbtn" href="https://www.amazon.co.jp/dp/B0HV26XCPL?th=1&amp;psc=1" target="_blank" rel="noopener">Amazonで見る</a>
         </div>
       </article>
 
@@ -319,11 +377,19 @@ document.addEventListener('click', function(e){
         </div>
         <div class="pimg"><img src="img/gara-kiku-2.jpg" width="900" height="900" loading="lazy" alt="菊の座布団カバー"></div>
         <div class="pbody">
-          <table class="spec">
-            <tr><th>サイズ</th><th>角房</th></tr>
-            <tr><td>銘仙判 55×59cm<br>八端判 59×63cm<br>大判 67×68cm</td><td>付き・無し</td></tr>
-          </table>
-          <a class="amzbtn" href="https://www.amazon.co.jp/dp/B0HV29H3Z4" target="_blank" rel="noopener">Amazonで見る</a>
+          <div class="pick" data-items="5950:B0HV2697X1,5900:B0HV239MTS|6050:B0HV2657ZG,6000:B0HV278B3X|6150:B0HV29H3Z4,6100:B0HV21ZMNR">
+            <fieldset><legend>サイズ</legend><div class="opts">
+              <label><input type="radio" name="size7" value="0" checked><span>銘仙判<small>55×59cm</small></span></label>
+              <label><input type="radio" name="size7" value="1"><span>八端判<small>59×63cm</small></span></label>
+              <label><input type="radio" name="size7" value="2"><span>大判<small>67×68cm</small></span></label>
+            </div></fieldset>
+            <fieldset><legend>角房</legend><div class="opts two">
+              <label><input type="radio" name="fusa7" value="0" checked><span>付き</span></label>
+              <label><input type="radio" name="fusa7" value="1"><span>無し</span></label>
+            </div></fieldset>
+            <p class="price" aria-live="polite"><b>5,950</b>円<small>税込・送料無料</small></p>
+          </div>
+          <a class="amzbtn" href="https://www.amazon.co.jp/dp/B0HV2697X1?th=1&amp;psc=1" target="_blank" rel="noopener">Amazonで見る</a>
         </div>
       </article>
 
@@ -417,5 +483,19 @@ document.addEventListener('click', function(e){
   <div class="wrap">小俣通商（ネットショップ：おかふか）<br><a href="/privacy/" style="font-size:12px;color:inherit">プライバシーポリシー</a>　<a href="/tokusho/" style="font-size:12px;color:inherit">特定商取引法に基づく表記</a></div>
 </footer>
 
+<script>
+document.querySelectorAll('.pick').forEach(function(box){
+  var items=box.dataset.items.split('|').map(function(r){return r.split(',')});
+  var link=box.parentNode.querySelector('.amzbtn');
+  function show(){
+    var c=box.querySelectorAll('input:checked');
+    var it=items[c[0].value][c[1].value].split(':');
+    box.querySelector('.price b').textContent=Number(it[0]).toLocaleString('ja-JP');
+    link.href='https://www.amazon.co.jp/dp/'+it[1]+'?th=1&psc=1';
+  }
+  box.addEventListener('change',show);
+  show();
+});
+</script>
 </body>
 </html>
