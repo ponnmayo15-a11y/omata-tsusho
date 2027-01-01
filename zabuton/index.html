@@ -92,6 +92,10 @@ document.addEventListener('click', function(e){
     .hero .sub{text-align:center}
   }
 
+  /* ---- 角房の紹介 ---- */
+  .fusa-img{display:block;width:100%;height:auto;border-radius:10px}
+  .fusa-cap{display:grid;grid-template-columns:1fr 1fr;margin:8px 0 12px;text-align:center;font-size:16px;color:var(--accent)}
+
   /* ---- ② 柄のカード（白地） ---- */
   .items{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:32px 0}
   .grid{display:grid;grid-template-columns:1fr;gap:20px}
@@ -160,7 +164,6 @@ document.addEventListener('click', function(e){
   .feat img{width:100%;aspect-ratio:2/1;object-fit:cover}
   .arrowed{position:relative}
   .arrowed svg{position:absolute;inset:0;width:100%;height:100%}
-  .feat .cap{font-size:13px;color:var(--ink-soft);margin:8px 16px 0}
   .feat h3{font-size:18px;margin:12px 16px 6px}
   .feat p{font-size:15px;line-height:1.75;color:var(--ink-soft);margin:0 16px 16px}
   .gallery{display:grid;grid-template-columns:1fr;gap:12px;margin-top:26px}
@@ -227,6 +230,16 @@ document.addEventListener('click', function(e){
       <li><b>八端判</b>59×63cm</li>
       <li><b>大判</b>67×68cm</li>
     </ul>
+  </div>
+</section>
+
+<!-- 角房の紹介 -->
+<section class="block">
+  <div class="wrap">
+    <h2>角房の付き・無し</h2>
+    <img class="fusa-img" src="img/hosei-kakubusa-2.jpg" width="1000" height="500" loading="lazy" alt="畳の上に置いた座布団カバーの角を2枚並べた写真。左は角房付き、右は角房無し">
+    <div class="fusa-cap"><span>角房付き</span><span>角房無し</span></div>
+    <p>四隅の角房は、付き・無しからお選びいただけます。<br>角房は、畳との擦れをやわらげます。</p>
   </div>
 </section>
 
@@ -427,15 +440,13 @@ document.addEventListener('click', function(e){
         <p>ほつれは、いつも端から始まります。裏地の端は、三本ロックでしっかり閉じました。</p>
       </div>
       <div class="feat">
-        <img src="img/hosei-kakubusa-2.jpg" width="1000" height="500" loading="lazy" alt="畳の上に置いた座布団カバーの角を2枚並べた写真。左は角房あり、右は角房なし">
-        <p class="cap">左が角房あり、右が角房なし</p>
-        <h3>角房 有り／無し</h3>
-        <p>四隅の角房は、有り・無しからお選びいただけます。角房は、畳との擦れをやわらげます。</p>
+        <img src="img/detail-kinran.jpg" width="1200" height="600" loading="lazy" alt="菊の柄の金襴の生地のアップ">
+        <h3>牡丹と菊、華やかな柄</h3>
+        <p>金糸がきらめく華やかな柄から、金糸を使わない落ち着いた柄まで取りそろえています。</p>
       </div>
     </div>
 
     <div class="gallery">
-      <img src="img/detail-kinran.jpg" width="1200" height="600" loading="lazy" alt="菊の柄の金襴の生地のアップ">
       <img src="img/detail-fusa-2.jpg" width="1200" height="600" loading="lazy" alt="座布団カバーの角と角房">
     </div>
   </div>
